@@ -2979,23 +2979,6 @@
     },
     {
      "rank": 3,
-     "name": "Microsoft Agent Framework",
-     "url": null,
-     "score": 74.8,
-     "tags": [],
-     "hn_devs": 3,
-     "hn_devs_12m": 1,
-     "hn_comments_12m": 9,
-     "hn_title_points": 973,
-     "lobsters": null,
-     "devto": null,
-     "github_stars": 185,
-     "downloads_month": null,
-     "tone": null,
-     "note": null
-    },
-    {
-     "rank": 4,
      "name": "LangGraph",
      "url": null,
      "score": 71.9,
@@ -3013,7 +2996,7 @@
      "source_query": true
     },
     {
-     "rank": 5,
+     "rank": 4,
      "name": "DSPy",
      "url": null,
      "score": 67.1,
@@ -3029,6 +3012,23 @@
      "tone": null,
      "note": null,
      "source_query": true
+    },
+    {
+     "rank": 5,
+     "name": "Microsoft Agent Framework",
+     "url": null,
+     "score": 66.9,
+     "tags": [],
+     "hn_devs": 3,
+     "hn_devs_12m": 1,
+     "hn_comments_12m": 9,
+     "hn_title_points": 973,
+     "lobsters": null,
+     "devto": null,
+     "github_stars": null,
+     "downloads_month": null,
+     "tone": null,
+     "note": null
     },
     {
      "rank": 6,
@@ -3659,5 +3659,15 @@
    ]
   }
  ],
- "corrections": []
+ "corrections": [
+  {
+   "date": "2026-12-06",
+   "category": "frameworks",
+   "tool": "Microsoft Agent Framework",
+   "field": "github_stars",
+   "from": 185,
+   "to": null,
+   "reason": "GitHub API returned 185 for microsoft/agent-framework (14,584 on 2026-11-08, fetch failed on 2026-11-23); implausible drop, set to null and category re-scored."
+  }
+ ]
 }
