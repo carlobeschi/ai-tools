@@ -24,8 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -60,5 +60,10 @@ jobs:
           git add data
           git commit -m "Add snapshot $DATE"
           git push -u origin "$BRANCH" --force
-          gh pr create --base main --head "$BRANCH" --title "Snapshot $DATE" --body-file "$RUNNER_TEMP/body.md" \
-            || echo "::warning::Branch $BRANCH is pushed but the PR could not be opened. Enable Settings > Actions > General > 'Allow GitHub Actions to create and approve pull requests', or open it by hand."
+          if gh pr view "$BRANCH" --json state --jq .state 2>/dev/null | grep -q OPEN; then
+            echo "PR for $BRANCH already open; branch updated."
+          elif ! gh pr create --base main --head "$BRANCH" --title "Snapshot $DATE" --body-file "$RUNNER_TEMP/body.md"; then
+            # Fail the job so a missing PR can't go unnoticed (the snapshot would never reach the site).
+            echo "::error::Branch $BRANCH is pushed but the PR could not be opened. Enable Settings > Actions > General > 'Allow GitHub Actions to create and approve pull requests', or open it by hand."
+            exit 1
+          fi
