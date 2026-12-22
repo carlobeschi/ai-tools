@@ -1,0 +1,456 @@
+{
+ "date": "2026-12-22",
+ "comments": 4384,
+ "authors": 2808,
+ "rounds": 2000,
+ "categories": {
+  "terminal": {
+   "Claude Code": {
+    "hn_devs": 389,
+    "ci90": [
+     359,
+     418
+    ],
+    "rank_ci90": [
+     1,
+     1
+    ],
+    "hn_devs_without_quoted_question": 389
+   },
+   "Codex CLI": {
+    "hn_devs": 261,
+    "ci90": [
+     235,
+     286
+    ],
+    "rank_ci90": [
+     2,
+     2
+    ],
+    "hn_devs_without_quoted_question": 258
+   },
+   "OpenCode": {
+    "hn_devs": 150,
+    "ci90": [
+     131,
+     170
+    ],
+    "rank_ci90": [
+     3,
+     3
+    ],
+    "hn_devs_without_quoted_question": 146
+   },
+   "Pi": {
+    "hn_devs": 83,
+    "ci90": [
+     69,
+     98
+    ],
+    "rank_ci90": [
+     4,
+     4
+    ],
+    "hn_devs_without_quoted_question": 79
+   },
+   "Aider": {
+    "hn_devs": 62,
+    "ci90": [
+     49,
+     75
+    ],
+    "rank_ci90": [
+     5,
+     5
+    ],
+    "hn_devs_without_quoted_question": 57
+   },
+   "DeepSeek Harness": {
+    "hn_devs": 11,
+    "ci90": [
+     6,
+     17
+    ],
+    "rank_ci90": [
+     6,
+     9
+    ],
+    "hn_devs_without_quoted_question": 11
+   },
+   "Goose": {
+    "hn_devs": 9,
+    "ci90": [
+     4,
+     14
+    ],
+    "rank_ci90": [
+     6,
+     10
+    ],
+    "hn_devs_without_quoted_question": 9
+   },
+   "Muse Code": {
+    "hn_devs": 9,
+    "ci90": [
+     4,
+     14
+    ],
+    "rank_ci90": [
+     6,
+     11
+    ],
+    "hn_devs_without_quoted_question": 4
+   },
+   "Gemini CLI": {
+    "hn_devs": 8,
+    "ci90": [
+     4,
+     13
+    ],
+    "rank_ci90": [
+     6,
+     11
+    ],
+    "hn_devs_without_quoted_question": 8
+   },
+   "Amp": {
+    "hn_devs": 5,
+    "ci90": [
+     2,
+     9
+    ],
+    "rank_ci90": [
+     8,
+     14
+    ],
+    "hn_devs_without_quoted_question": 5
+   },
+   "Copilot CLI": {
+    "hn_devs": 4,
+    "ci90": [
+     1,
+     7
+    ],
+    "rank_ci90": [
+     9,
+     14
+    ],
+    "hn_devs_without_quoted_question": 4
+   },
+   "Mistral Vibe": {
+    "hn_devs": 3,
+    "ci90": [
+     1,
+     6
+    ],
+    "rank_ci90": [
+     9,
+     15
+    ],
+    "hn_devs_without_quoted_question": 3
+   },
+   "Crush": {
+    "hn_devs": 2,
+    "ci90": [
+     0,
+     5
+    ],
+    "rank_ci90": [
+     11,
+     20
+    ],
+    "hn_devs_without_quoted_question": 2
+   },
+   "Kimi CLI": {
+    "hn_devs": 1,
+    "ci90": [
+     0,
+     3
+    ],
+    "rank_ci90": [
+     12,
+     17
+    ],
+    "hn_devs_without_quoted_question": 1
+   },
+   "Qwen Code": {
+    "hn_devs": 1,
+    "ci90": [
+     0,
+     3
+    ],
+    "rank_ci90": [
+     12,
+     17
+    ],
+    "hn_devs_without_quoted_question": 1
+   },
+   "Zerostack": {
+    "hn_devs": 1,
+    "ci90": [
+     0,
+     3
+    ],
+    "rank_ci90": [
+     12,
+     17
+    ],
+    "hn_devs_without_quoted_question": 1
+   },
+   "Codewhale": {
+    "hn_devs": 1,
+    "ci90": [
+     0,
+     3
+    ],
+    "rank_ci90": [
+     12,
+     17
+    ],
+    "hn_devs_without_quoted_question": 1
+   },
+   "jcode": {
+    "hn_devs": 0,
+    "ci90": [
+     0,
+     0
+    ],
+    "rank_ci90": [
+     17,
+     18
+    ],
+    "hn_devs_without_quoted_question": 0
+   },
+   "Plandex": {
+    "hn_devs": 0,
+    "ci90": [
+     0,
+     0
+    ],
+    "rank_ci90": [
+     18,
+     19
+    ],
+    "hn_devs_without_quoted_question": 0
+   },
+   "Droid": {
+    "hn_devs": 0,
+    "ci90": [
+     0,
+     0
+    ],
+    "rank_ci90": [
+     19,
+     20
+    ],
+    "hn_devs_without_quoted_question": 0
+   },
+   "Open Interpreter": {
+    "hn_devs": 0,
+    "ci90": [
+     0,
+     0
+    ],
+    "rank_ci90": [
+     21,
+     21
+    ],
+    "hn_devs_without_quoted_question": 0
+   },
+   "Kiro CLI": {
+    "hn_devs": 0,
+    "ci90": [
+     0,
+     0
+    ],
+    "rank_ci90": [
+     22,
+     22
+    ],
+    "hn_devs_without_quoted_question": 0
+   }
+  },
+  "editors": {
+   "Cursor": {
+    "hn_devs": 194,
+    "ci90": [
+     172,
+     216
+    ],
+    "rank_ci90": [
+     1,
+     1
+    ],
+    "hn_devs_without_quoted_question": 190
+   },
+   "VS Code + Copilot": {
+    "hn_devs": 58,
+    "ci90": [
+     46,
+     70
+    ],
+    "rank_ci90": [
+     2,
+     4
+    ],
+    "hn_devs_without_quoted_question": 58
+   },
+   "Zed": {
+    "hn_devs": 56,
+    "ci90": [
+     44,
+     69
+    ],
+    "rank_ci90": [
+     2,
+     4
+    ],
+    "hn_devs_without_quoted_question": 56
+   },
+   "Windsurf": {
+    "hn_devs": 55,
+    "ci90": [
+     44,
+     68
+    ],
+    "rank_ci90": [
+     2,
+     4
+    ],
+    "hn_devs_without_quoted_question": 55
+   },
+   "Antigravity": {
+    "hn_devs": 30,
+    "ci90": [
+     21,
+     40
+    ],
+    "rank_ci90": [
+     5,
+     7
+    ],
+    "hn_devs_without_quoted_question": 30
+   },
+   "Cline": {
+    "hn_devs": 28,
+    "ci90": [
+     19,
+     37
+    ],
+    "rank_ci90": [
+     5,
+     7
+    ],
+    "hn_devs_without_quoted_question": 28
+   },
+   "Neovim (CodeCompanion / avante)": {
+    "hn_devs": 22,
+    "ci90": [
+     14,
+     30
+    ],
+    "rank_ci90": [
+     5,
+     8
+    ],
+    "hn_devs_without_quoted_question": 22
+   },
+   "Kiro": {
+    "hn_devs": 14,
+    "ci90": [
+     8,
+     20
+    ],
+    "rank_ci90": [
+     7,
+     10
+    ],
+    "hn_devs_without_quoted_question": 14
+   },
+   "JetBrains Junie": {
+    "hn_devs": 11,
+    "ci90": [
+     6,
+     17
+    ],
+    "rank_ci90": [
+     8,
+     11
+    ],
+    "hn_devs_without_quoted_question": 11
+   },
+   "Continue": {
+    "hn_devs": 10,
+    "ci90": [
+     5,
+     15
+    ],
+    "rank_ci90": [
+     8,
+     12
+    ],
+    "hn_devs_without_quoted_question": 10
+   },
+   "Kilo Code": {
+    "hn_devs": 6,
+    "ci90": [
+     2,
+     10
+    ],
+    "rank_ci90": [
+     10,
+     13
+    ],
+    "hn_devs_without_quoted_question": 6
+   },
+   "Roo Code": {
+    "hn_devs": 5,
+    "ci90": [
+     2,
+     9
+    ],
+    "rank_ci90": [
+     10,
+     13
+    ],
+    "hn_devs_without_quoted_question": 5
+   },
+   "Emacs gptel": {
+    "hn_devs": 3,
+    "ci90": [
+     1,
+     6
+    ],
+    "rank_ci90": [
+     11,
+     13
+    ],
+    "hn_devs_without_quoted_question": 3
+   },
+   "Whiteboard": {
+    "hn_devs": 0,
+    "ci90": [
+     0,
+     0
+    ],
+    "rank_ci90": [
+     14,
+     14
+    ],
+    "hn_devs_without_quoted_question": 0
+   },
+   "Void": {
+    "hn_devs": 0,
+    "ci90": [
+     0,
+     0
+    ],
+    "rank_ci90": [
+     15,
+     15
+    ],
+    "hn_devs_without_quoted_question": 0
+   }
+  }
+ }
+}

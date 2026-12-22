@@ -1,0 +1,416 @@
+{
+ "date": "2026-12-22",
+ "months": [
+  "2026-10",
+  "2026-11"
+ ],
+ "tools": {
+  "terminal/Claude Code": {
+   "category": "terminal",
+   "name": "Claude Code",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:CLAUDE.md",
+     "note": "project memory file",
+     "total": 1148928,
+     "incomplete": false,
+     "sample": [
+      "marcobambini/gravity/CLAUDE.md",
+      "kousen/java_8_recipes/CLAUDE.md",
+      "spaceamoeba-t/tapq/CLAUDE.md",
+      "BrowserOperator/browser-operator-core/CLAUDE.md",
+      "Roznoshchik/Lurnby/CLAUDE.md"
+     ]
+    },
+    {
+     "kind": "commit",
+     "q": "\"noreply@anthropic.com\"",
+     "month": "2026-10",
+     "note": "default Co-Authored-By trailer",
+     "total": 15288530,
+     "sample": [
+      "hoangtmbk/skills",
+      "SkaiVerse/Photocraft-Backup",
+      "alefe7z/Cdrtracedraw",
+      "marcdugue-hub/TimetoUnfix",
+      "joelhooks/jex"
+     ]
+    },
+    {
+     "kind": "commit",
+     "q": "\"noreply@anthropic.com\"",
+     "month": "2026-11",
+     "note": "default Co-Authored-By trailer",
+     "total": 10465479,
+     "sample": [
+      "mia-cx/Caelestis",
+      "MorphoCloud/MorphoCloudWorkflow",
+      "greatgc-flow/peerhub",
+      "Bobikobi/loomvale",
+      "AlbertoRacerro/JarvisOS"
+     ]
+    }
+   ]
+  },
+  "terminal/Codex CLI": {
+   "category": "terminal",
+   "name": "Codex CLI",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "path:.codex",
+     "note": "repo-level .codex folder (candidate)",
+     "total": 328192,
+     "incomplete": false,
+     "sample": [
+      "nikivdev/go/.codex/agents.md",
+      "ModelEngine-Group/fit-framework/.codex/README.md",
+      "B-M-Capital-Research/honeclaw/.codex/README.md",
+      "akumidv/tradingview-assistant-chrome-extension/.codex/README.md",
+      "huangserva/skill-prompt-generator/.codex/codex.md"
+     ]
+    }
+   ]
+  },
+  "terminal/OpenCode": {
+   "category": "terminal",
+   "name": "OpenCode",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:opencode.json",
+     "note": "project config",
+     "total": 44800,
+     "incomplete": false,
+     "sample": [
+      "hashicorp/design-system/opencode.json",
+      "nebius/token-factory-cookbook/coding/opencode.jsonc.example1",
+      "aimeoa/hanshuang-codex/seep-kit/Tool/mcp/opencode.jsonc.template",
+      "Zproger/ConceptLoom/adapters/opencode/opencode.json.template",
+      "illusionaireal/oh-my-patent/opencode.jsonc.example"
+     ]
+    }
+   ]
+  },
+  "terminal/Pi": {
+   "category": "terminal",
+   "name": "Pi",
+   "traces": []
+  },
+  "terminal/Aider": {
+   "category": "terminal",
+   "name": "Aider",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:.aider.conf.yml",
+     "note": "project config",
+     "total": 1111,
+     "incomplete": false,
+     "sample": [
+      "anefzaoui/misterdownloadmanager/.aider.conf.yml",
+      "quartznet/quartznet/.aider.conf.yml",
+      "sysown/proxysql/.aider.conf.yml",
+      "Provenance-Emu/Provenance/.aider.conf.yml",
+      "HariSekhon/DevOps-Bash-tools/configs/.aider.conf.yml"
+     ]
+    },
+    {
+     "kind": "commit",
+     "q": "\"aider@aider.chat\"",
+     "month": "2026-10",
+     "note": "Co-authored-by: aider (<model>) trailer",
+     "total": 5078,
+     "sample": [
+      "WoollyAndWooden/NuzlockePlanner",
+      "MaleeshaKumarage/readysetsiivous",
+      "phoennixnova/qwen-lab",
+      "Swissystem7/MelodyMath",
+      "WoollyAndWooden/NuzlockePlanner"
+     ]
+    },
+    {
+     "kind": "commit",
+     "q": "\"aider@aider.chat\"",
+     "month": "2026-11",
+     "note": "Co-authored-by: aider (<model>) trailer",
+     "total": 4792,
+     "sample": [
+      "harryhoang156156/logic-transpiler-engine",
+      "harryhoang156156/logic-transpiler-engine",
+      "shipvo/shipvo",
+      "harryhoang156156/logic-transpiler-engine",
+      "harryhoang156156/logic-transpiler-engine"
+     ]
+    }
+   ]
+  },
+  "terminal/Gemini CLI": {
+   "category": "terminal",
+   "name": "Gemini CLI",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:GEMINI.md",
+     "note": "context file",
+     "total": 74240,
+     "incomplete": false,
+     "sample": [
+      "X-Wei/flutter_catalog/GEMINI.md",
+      "jtblin/kube2iam/GEMINI.md",
+      "OnyxAxisOwO/ObsidianArc/GEMINI.md",
+      "hyperledger-iroha/iroha/GEMINI.md",
+      "leonbehero/Code/gemini.md"
+     ]
+    }
+   ]
+  },
+  "terminal/DeepSeek Harness": {
+   "category": "terminal",
+   "name": "DeepSeek Harness",
+   "traces": []
+  },
+  "terminal/Copilot CLI": {
+   "category": "terminal",
+   "name": "Copilot CLI",
+   "traces": []
+  },
+  "terminal/Mistral Vibe": {
+   "category": "terminal",
+   "name": "Mistral Vibe",
+   "traces": []
+  },
+  "terminal/Goose": {
+   "category": "terminal",
+   "name": "Goose",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:.goosehints",
+     "note": "hints file",
+     "total": 343,
+     "incomplete": false,
+     "sample": [
+      "aaif-goose/goose/.goosehints",
+      "aaif-goose/goose/ui/desktop/.goosehints",
+      "edwardkim/rhwp/.goosehints",
+      "sipyourdrink-ltd/bernstein/.goosehints",
+      "borghei/Claude-Skills/.goosehints"
+     ]
+    }
+   ]
+  },
+  "editors/Zed": {
+   "category": "editors",
+   "name": "Zed",
+   "traces": []
+  },
+  "editors/Cursor": {
+   "category": "editors",
+   "name": "Cursor",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:.cursorrules",
+     "note": "legacy rules file",
+     "total": 32000,
+     "incomplete": false,
+     "sample": [
+      "ludoguenet/laravel-zap/.cursorrules",
+      "o19s/hello-ltr/.cursorrules",
+      "mxstbr/mxstbr.com/.cursorrules",
+      "DumbWareio/DumbDrop/.cursorrules",
+      "samurmaykrr/zqlz/.cursorrules"
+     ]
+    },
+    {
+     "kind": "commit",
+     "q": "\"cursoragent@cursor.com\"",
+     "month": "2026-10",
+     "note": "background agent co-author",
+     "total": 1076004,
+     "sample": [
+      "Tencent-Hunyuan/Hy-Memory",
+      "ROCm/aorta",
+      "content-hive/content-hive",
+      "TinyComms/tinyserver",
+      "mikavero/koolcontrol"
+     ]
+    },
+    {
+     "kind": "commit",
+     "q": "\"cursoragent@cursor.com\"",
+     "month": "2026-11",
+     "note": "background agent co-author",
+     "total": 788101,
+     "sample": [
+      "ROCm/ATOM",
+      "adrien-k/baguette",
+      "txrunx/traccar",
+      "vasubansal1033/codecrafters-inference-engine-go",
+      "AMD-AGI/Primus-SaFE"
+     ]
+    }
+   ]
+  },
+  "editors/Cline": {
+   "category": "editors",
+   "name": "Cline",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:.clinerules",
+     "note": "rules file",
+     "total": 5304,
+     "incomplete": false,
+     "sample": [
+      "freegroup/draw2d/.clinerules",
+      "agillis/esphome-modular-lvgl-buttons/.clinerules",
+      "GoldenPotato137/PotatoVN/.clinerules",
+      "cyanheads/atlas-mcp-server/.clinerules",
+      "mizchi/ailab/.clinerules"
+     ]
+    }
+   ]
+  },
+  "editors/VS Code + Copilot": {
+   "category": "editors",
+   "name": "VS Code + Copilot",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:copilot-instructions.md path:.github",
+     "note": "repo instructions (also Copilot CLI and coding agent)",
+     "total": 168704,
+     "incomplete": false,
+     "sample": [
+      "Hwa-seop/aicoding_test/.gitHub/copilot-instructions.md",
+      "Adept-Team-OS/OSRS.github.io/.GitHub/copilot-instructions.md",
+      "Skadie26/GitHub-Copilot-Playground/.gitHub/copilot-instructions.md",
+      "linsalrob/OligoDesigner/.GitHub/copilot-instructions.md",
+      "gaoshang1990/cmake_demo/.Github/copilot-instructions.md"
+     ]
+    },
+    {
+     "kind": "commit",
+     "q": "\"Co-authored-by: Copilot\"",
+     "month": "2026-10",
+     "note": "Copilot coding agent co-author",
+     "total": 345370,
+     "sample": [
+      "petrolal/tarot-ide",
+      "lingeniare/vegaide",
+      "petrolal/tarot-ide",
+      "hcmue-hmduck/DuckCode",
+      "lingeniare/vegaide"
+     ]
+    },
+    {
+     "kind": "commit",
+     "q": "\"Co-authored-by: Copilot\"",
+     "month": "2026-11",
+     "note": "Copilot coding agent co-author",
+     "total": 785567,
+     "sample": [
+      "devkimchi/app-modernisation-workshop",
+      "mdrakiburrahman/rust-playground",
+      "maheshnallada/ConversenseAI",
+      "idokatz86/Archmorph",
+      "devkimchi/app-modernisation-workshop"
+     ]
+    }
+   ]
+  },
+  "editors/Antigravity": {
+   "category": "editors",
+   "name": "Antigravity",
+   "traces": []
+  },
+  "editors/Windsurf": {
+   "category": "editors",
+   "name": "Windsurf",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:.windsurfrules",
+     "note": "rules file",
+     "total": 4928,
+     "incomplete": false,
+     "sample": [
+      "moinulmoin/chadnext/.windsurfrules",
+      "Stevenic/vectra/.windsurfrules",
+      "quantalogic/quantalogic/.windsurfrules",
+      "vuepress-reco/vuepress-theme-reco/.windsurfrules",
+      "meta-quest/webxr-first-steps/.windsurfrules"
+     ]
+    }
+   ]
+  },
+  "editors/Kilo Code": {
+   "category": "editors",
+   "name": "Kilo Code",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "path:.kilocode/rules",
+     "note": "rules folder (files, not repos)",
+     "total": 2274,
+     "incomplete": false,
+     "sample": [
+      "wavetermdev/waveterm/.kilocode/rules/rules.md",
+      "huahua132/skynet_fly/.kilocode/rules/skynet_fly.md",
+      "Noizefield/audio-plugin-coder/.kilocode/rules/agent.md",
+      "Noizefield/audio-plugin-coder/.kilocode/rules/file-naming-conventions.md",
+      "GoldenPotato137/PotatoVN/.kilocode/rules/project-info-galgamemanager-server.md"
+     ]
+    }
+   ]
+  },
+  "editors/Neovim (CodeCompanion / avante)": {
+   "category": "editors",
+   "name": "Neovim (CodeCompanion / avante)",
+   "traces": []
+  },
+  "editors/Kiro": {
+   "category": "editors",
+   "name": "Kiro",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:product.md path:.kiro/steering",
+     "note": "default steering file, about one per repo",
+     "total": 4032,
+     "incomplete": false,
+     "sample": [
+      "sanlike0911/node-red-contrib-tplink-tapo-connect-api/.kiro/steering/product.md",
+      "awslabs/aws-java-nio-spi-for-s3/.kiro/steering/product.md",
+      "WeAllCode/website/.kiro/steering/product.md",
+      "awslabs/sra-verify/.kiro/steering/product.md",
+      "govuk-one-login/ipv-core-front/.kiro/steering/product.md"
+     ]
+    }
+   ]
+  },
+  "editors/Roo Code": {
+   "category": "editors",
+   "name": "Roo Code",
+   "traces": [
+    {
+     "kind": "file",
+     "q": "filename:.roomodes",
+     "note": "custom modes file",
+     "total": 1008,
+     "incomplete": false,
+     "sample": [
+      "appleboy/gorush/.roomodes",
+      "zgsm-ai/costrict/.roomodes",
+      "batfish/batfish/.roomodes",
+      "cyberagiinc/DevDocs/.roomodes",
+      "GreatScottyMac/RooFlow/config/.roomodes"
+     ]
+    }
+   ]
+  }
+ }
+}
