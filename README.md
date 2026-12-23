@@ -1,50 +1,63 @@
-# ai-tools
-Visuals and trends around AI tools adoption in software development
+# AI Tools
 
-## Treemap view
+## It started with a treemap.
 
-`index.html` shows one treemap per category: each tile is a tool, its area is the tool's share within the category.
-The default size is the number of Hacker News developers who name the tool in "what's your setup" threads;
-a toggle switches to Alexis's composite score. Hover a tile for the details.
+A friend and colleague of mine, Alexis Santos, shared something on LinkedIn. He’d been experimenting with how much Claude could do on its own, given a single, fairly open-ended prompt.
 
-Open it with any static server (it loads the JSON with `fetch`), e.g. `python3 -m http.server`, or via GitHub Pages.
+The result was an [AI Dev Tools Field Guide](https://alexissantos.dev/ai-dev-tools/).
 
-## Stack self-assessment
+I thought I’d have a little play with the visualisation. I’ve always had a soft spot for treemaps.
 
-`assess.html` asks which tools you use in each category (top 10 chips, Alexis's other scored tools, or free text), then
-shows the same treemaps with a person marker on your picks and a 0-100 mainstream-vs-niche bar.
-Each pick scores `sqrt(devs naming it / devs naming the category leader)`; tools outside the top 10 score 0; a category
-is the mean of its picks and the headline is the mean of answered categories. Answers stay in the browser
-(localStorage) and the result is shareable through the URL hash, e.g. `assess.html#terminal=Claude%20Code&editors=Zed`.
+**[Explore the treemaps →](https://carlobeschi.github.io/ai-tools/)**
 
-### Tests
+[![Treemaps of terminal agents, editors and tools for running multiple agents. Larger rectangles indicate more Hacker News commenters mentioning a tool within its category.](docs/treemap.jpg)](https://carlobeschi.github.io/ai-tools/?snapshot=2026-12-21)
 
-`node tests/assess.test.js` plays seven developer scenarios in headless Chromium (category leaders everywhere, strong
-runners-up, a mixed stack, only invented tool names, free text matching a known tool, niche-but-scored tools, and
-someone who uses nothing). It checks score, label, markers and the shared link against values worked out by hand from
-the pinned 2026-11-07 snapshot, so changing the latest snapshot does not affect its expected numbers. Update them only
-if the scoring or that historical snapshot changes. Run `npm install` and `npx playwright install chromium` once to
-install the test dependencies. If the D3 CDN is unreachable, set `D3_PATH` to a local `d3.min.js`.
+*Three of the twelve categories, 21 December 2026.*
 
-## Trends
+Then I started wondering how mainstream (or peculiar) my own choice of tools was. And whether other people might be curious about theirs.
 
-`trends.html` compares snapshots: per category, each tool's sparkline across snapshots, its latest value and the change
-since the previous one, for HN comments, HN devs, stars, downloads and score, plus the biggest movers. Signals that our
-recurring run measures differently from the source are compared only between our own snapshots. Short-window star and
-rolling-download changes can be noisy; verify large moves before treating them as durable adoption.
+**[Check your stack →](https://carlobeschi.github.io/ai-tools/assess.html)**
 
-## Data
+And then, given how quickly things are changing, wouldn’t it be interesting to see how some of these numbers evolve over time?
 
-- `data/snapshots/<date>.json`: one snapshot per research run (schema_version 1). Each has the source, corpus size,
-  field definitions, the HN setup poll, and 12 categories with their top 10 tools and raw metrics.
-- `data/snapshots/index.json`: list of snapshots and which one is the latest. New runs add a file here, which is what
-  the trend views will build on.
-- First snapshot (2026-11-07) comes from [Alexis Santos's AI Dev Tools Field Guide](https://alexissantos.dev/ai-dev-tools/).
-  Categories 1-8 and the first four tools of "Model access & routing" match his `tools.json`; the rest was transcribed
-  from the rendered page and has rounded numbers (flagged as `verbatim: false`).
-- `scripts/seed_snapshot_2026-11-07.py` regenerates that first snapshot.
-- Later snapshots are collected every two weeks by a GitHub Action (`.github/workflows/snapshot.yml` runs
-  `scripts/collect_snapshot.py` over `scripts/tracked_tools.json`) and arrive as a pull request. They add `kind:
-  "collected"`, `method`, `hn_devs_12m` and `others` (tracked tools outside the top 10); raw counts and samples go
-  to `data/raw/<date>.json`. See [docs/methodology.md](docs/methodology.md).
-- The main treemap links to older snapshots; any page also takes `?snapshot=YYYY-MM-DD` to show one directly.
+So I set up a little automation to go back to the sources every couple of weeks, collect fresh data and build a history.
+
+**[Explore the trends →](https://carlobeschi.github.io/ai-tools/trends.html)**
+
+## A little more than a personal curiosity
+
+At Treatwell, where I work, we have a fairly standard engineering toolkit, but we also give people quite a bit of freedom to choose their own tools.
+
+We often compare notes on what we’re using, what we’re trying and what’s working for us.
+
+This is one of those pleasant intersections between something I’m personally curious about and something I do for a living.
+
+## What are we actually measuring?
+
+I’ve spent quite a bit of my working life thinking about how we measure things in software engineering. Team performance, productivity, developer experience.
+
+Some of the same questions have followed me here.
+
+What people mention on Hacker News, what they star on GitHub, what they download and what they actually use every day are rather different things.
+
+How much can we learn about the latter from the former?
+
+I’ve recently come back to this project with a renewed interest in the methodology. There’s quite a bit more I’d like to explore.
+
+[Notes on data collection, methodology and limitations →](docs/methodology.md)
+
+## Building on somebody else’s work
+
+The starting point for all of this was Alexis’s [AI Dev Tools Field Guide](https://alexissantos.dev/ai-dev-tools/), including its original dataset, taxonomy and scoring approach.
+
+My contributions include the visualisations, the stack self-assessment, the recurring data collection and the exploration of trends over time.
+
+If any of this gives you an idea, take it and make it your own. I’d love to see where you take it.
+
+## Under the hood
+
+- [Running locally](docs/development.md#running-locally)
+- [How the stack assessment works](docs/scoring.md)
+- [Historical snapshots](docs/development.md#historical-snapshots)
+- [Automated data collection](docs/methodology.md#recurring-snapshots-every-two-weeks)
+- [Development and testing](docs/development.md#testing)
